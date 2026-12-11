@@ -1,23 +1,10 @@
 # Formula 1 History Website
 
-A multi-page static website dedicated to Formula 1 history, championship records, drivers and teams.
+A personal website dedicated to the history of Formula 1, including championship records, drivers and teams.
 
-Built using HTML5, CSS3 and Bootstrap 5, the website presents historical Formula 1 information through structured tables, image-based cards, custom layouts and navigable pages.
+I developed this website as a personal challenge to see how much I could achieve using only HTML and CSS without writing any custom JavaScript. Bootstrap 5 was used alongside custom CSS for styling, layouts and components such as dropdown menus and carousels.
 
-## Features
-
-- Multi-page static website
-- Formula 1 World Drivers' Championship history
-- Formula 1 World Constructors' Championship history
-- Driver and team information
-- Championship records and historical data tables
-- Image-based championship cards
-- Interactive image carousel
-- Navigation menus
-- Contact page
-- References page
-- Custom CSS styling
-- Bootstrap components and layouts
+As someone interested in Formula 1, I wanted to combine one of my hobbies with frontend development while improving my HTML and CSS skills.
 
 ## Technologies Used
 
@@ -25,27 +12,24 @@ Built using HTML5, CSS3 and Bootstrap 5, the website presents historical Formula
 - CSS3
 - Bootstrap 5
 
-The website does not require a backend server, database, package manager or custom JavaScript code. Bootstrap's JavaScript bundle provides interactive components such as dropdown menus and carousels.
+No custom JavaScript, backend server or database was used in the development of this project. Interactive Bootstrap components rely on Bootstrap's built-in JavaScript bundle.
 
-## Technical Implementation
+## Features
 
-The website demonstrates several fundamental frontend development concepts:
-
-- Multi-page website architecture
-- HTML document structure
+- Formula 1 World Drivers' Championship history
+- Formula 1 World Constructors' Championship history
+- Driver and team information
+- Historical championship tables
+- Image cards and carousels
+- Navigation menus
 - Custom CSS styling
-- Bootstrap grid systems and layout components
-- Navigation between related pages
-- Presentation of historical data using HTML tables
-- Image-based cards and carousels
-- Organization of static assets
-- Consistent visual styling across multiple pages
+- Contact and references pages
 
 ## Interfaces
 
 ### Home Page
 
-The home page introduces the website and provides navigation to the championship history and drivers and teams sections.
+The main page introduces the website and provides navigation to the other sections.
 
 ![Home Page 1](images/home-page-1.png)
 
@@ -53,7 +37,7 @@ The home page introduces the website and provides navigation to the championship
 
 ### World Drivers' Championship
 
-This section presents the history of the Formula 1 World Drivers' Championship through historical records, tables and championship information.
+This section covers the history of the World Drivers' Championship, including championship winners and historical records.
 
 ![World Drivers' Championship 1](images/world-drivers-championship-1.png)
 
@@ -61,7 +45,7 @@ This section presents the history of the Formula 1 World Drivers' Championship t
 
 ### World Constructors' Championship
 
-This section presents Formula 1 constructor championship history and associated records.
+This section covers the history of the World Constructors' Championship and the teams that have won it.
 
 ![World Constructors' Championship 1](images/world-constructors-championship-1.png)
 
@@ -79,13 +63,11 @@ This section provides information about Formula 1 drivers and teams.
 
 ### Contact Page
 
-The contact page provides information about the website's creator.
-
 ![Contact Page](images/contact-page.png)
 
 ### References Page
 
-The references page lists sources used in the preparation of the website.
+The references page contains the sources used while developing the website.
 
 ![References Page](images/references-page.png)
 
@@ -101,93 +83,43 @@ f1website/
 ├── contact.html
 ├── references.html
 ├── CSS.css
-│
 ├── Assets/
-│   └── Website images and visual assets
-│
 ├── drivers/
-│   └── Driver-related resources
-│
 ├── teams/
-│   └── Team-related resources
-│
 ├── images/
-│   └── README screenshots
-│
 └── README.md
 ```
 
-## Main Pages
+## Running the Website Locally
 
-| File | Description |
-|---|---|
-| `index.html` | Main page and website navigation |
-| `wdc.html` | World Drivers' Championship history |
-| `wcc.html` | World Constructors' Championship history |
-| `driversandteams.html` | Formula 1 drivers and teams |
-| `contact.html` | Contact information |
-| `references.html` | Website references |
-| `CSS.css` | Custom website styling |
-
-## Installation and Usage
-
-The project is a static website. No package installation, backend server or database configuration is required.
-
-An internet connection is recommended because Bootstrap resources are loaded through a CDN.
-
-### 1. Clone the repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/alphanalgul/f1website.git
 cd f1website
 ```
 
-Alternatively, download the repository as a ZIP archive using the GitHub Code menu and extract it locally.
+Open `index.html` in your browser.
 
-### 2. Open the website
+Alternatively, you can open the project in Visual Studio Code and use the Live Server extension.
 
-Open `index.html` directly in a web browser.
-
-### 3. Run using Visual Studio Code Live Server (Optional)
-
-For local development:
-
-1. Open the project folder in Visual Studio Code.
-2. Install the Live Server extension.
-3. Right-click `index.html`.
-4. Select Open with Live Server.
-
-The website will open in your browser and automatically refresh when changes are saved.
-
-## Updating the Local Repository
-
-If you have already cloned the repository, retrieve the latest changes using:
-
-```bash
-git pull origin main
-```
+Since this is a static website, no dependency installation or database configuration is required. An internet connection is needed to load the external Bootstrap resources.
 
 ## Future Improvements
 
-- Improving mobile responsiveness
-- Adding functional search and filtering
-- Expanding historical championship records
-- Adding more driver and team profiles
-- Improving accessibility
-- Adding custom JavaScript functionality
-- Deploying the website using GitHub Pages
+- Improve mobile responsiveness
+- Expand driver and team information
+- Update historical championship records
+- Improve accessibility
+- Add search and filtering if the project is expanded to include custom JavaScript
 
 ## Disclaimer
 
-This is an unofficial, fan-made educational project and is not affiliated with Formula 1 or its associated organizations.
-
-Historical information and third-party visual materials are used for informational purposes. Relevant sources are listed on the references page.
+This is an unofficial, fan-made project and is not affiliated with Formula 1. The sources used for historical information and visual materials are listed on the references page.
 
 ## Author
 
 Alphan Algül
-
-Computer Engineering graduate from Middle East Technical University Northern Cyprus Campus (METU NCC).
 
 - [GitHub](https://github.com/alphanalgul)
 - [LinkedIn](https://www.linkedin.com/in/alphan-alg%C3%BCl-31502b266/)
