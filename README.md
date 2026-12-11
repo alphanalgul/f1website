@@ -1,100 +1,97 @@
 # Formula 1 History Website
 
-A static Formula 1 information website developed using only **HTML and CSS** as a challenge.
+A multi-page static website dedicated to Formula 1 history, championship records, drivers and teams.
 
-The goal of this project was to practice building a complete multi-page website without using JavaScript, backend technologies, databases, or frontend frameworks. The website presents Formula 1 history, including World Drivers' Championship records, World Constructors' Championship records, drivers, teams, contact information, and references.
-
----
-
-## Project Purpose
-
-This project was created to improve my frontend development fundamentals by focusing on:
-
-- Structuring pages with HTML
-- Styling layouts with CSS
-- Organizing images and assets
-- Creating a complete multi-page static website
-- Presenting historical sports data in a clean and readable format
-
-The main challenge was to build the project using only **HTML and CSS** while still keeping the website organized, visually clear, and easy to navigate.
-
----
-
-## Technologies Used
-
-- HTML5
-- CSS3
-
-No JavaScript, backend framework, frontend framework, or database was used in this project.
-
----
+Built using HTML5, CSS3 and Bootstrap 5, the website presents historical Formula 1 information through structured tables, image-based cards, custom layouts and navigable pages.
 
 ## Features
 
 - Multi-page static website
 - Formula 1 World Drivers' Championship history
 - Formula 1 World Constructors' Championship history
-- Formula 1 drivers and teams section
-- Championship records tables
+- Driver and team information
+- Championship records and historical data tables
 - Image-based championship cards
+- Interactive image carousel
+- Navigation menus
 - Contact page
 - References page
 - Custom CSS styling
-- Organized project structure
+- Bootstrap components and layouts
 
----
+## Technologies Used
+
+- HTML5
+- CSS3
+- Bootstrap 5
+
+The website does not require a backend server, database, package manager or custom JavaScript code. Bootstrap's JavaScript bundle provides interactive components such as dropdown menus and carousels.
+
+## Technical Implementation
+
+The website demonstrates several fundamental frontend development concepts:
+
+- Multi-page website architecture
+- HTML document structure
+- Custom CSS styling
+- Bootstrap grid systems and layout components
+- Navigation between related pages
+- Presentation of historical data using HTML tables
+- Image-based cards and carousels
+- Organization of static assets
+- Consistent visual styling across multiple pages
 
 ## Interfaces
 
-### Home Page 1
+### Home Page
+
+The home page introduces the website and provides navigation to the championship history and drivers and teams sections.
 
 ![Home Page 1](images/home-page-1.png)
 
-### Home Page 2
-
 ![Home Page 2](images/home-page-2.png)
 
-### World Drivers' Championship 1
+### World Drivers' Championship
+
+This section presents the history of the Formula 1 World Drivers' Championship through historical records, tables and championship information.
 
 ![World Drivers' Championship 1](images/world-drivers-championship-1.png)
 
-### World Drivers' Championship 2
-
 ![World Drivers' Championship 2](images/world-drivers-championship-2.png)
 
-### World Constructors' Championship 1
+### World Constructors' Championship
+
+This section presents Formula 1 constructor championship history and associated records.
 
 ![World Constructors' Championship 1](images/world-constructors-championship-1.png)
 
-### World Constructors' Championship 2
-
 ![World Constructors' Championship 2](images/world-constructors-championship-2.png)
 
-### Drivers and Teams 1
+### Drivers and Teams
+
+This section provides information about Formula 1 drivers and teams.
 
 ![Drivers and Teams 1](images/drivers-and-teams-1.png)
 
-### Drivers and Teams 2
-
 ![Drivers and Teams 2](images/drivers-and-teams-2.png)
-
-### Drivers and Teams 3
 
 ![Drivers and Teams 3](images/drivers-and-teams-3.png)
 
 ### Contact Page
 
+The contact page provides information about the website's creator.
+
 ![Contact Page](images/contact-page.png)
 
 ### References Page
 
-![References Page](images/references-page.png)
+The references page lists sources used in the preparation of the website.
 
----
+![References Page](images/references-page.png)
 
 ## Project Structure
 
-```txt
+```text
 f1website/
 │
 ├── index.html
@@ -103,107 +100,94 @@ f1website/
 ├── driversandteams.html
 ├── contact.html
 ├── references.html
-│
 ├── CSS.css
 │
 ├── Assets/
-│   └── website images and assets
+│   └── Website images and visual assets
+│
+├── drivers/
+│   └── Driver-related resources
+│
+├── teams/
+│   └── Team-related resources
 │
 ├── images/
 │   └── README screenshots
 │
 └── README.md
+```
 
-## How to Download and Run the Project
+## Main Pages
 
-This project is a static website built only with HTML and CSS.
-No installation, backend server, database, or package manager is required.
+| File | Description |
+|---|---|
+| `index.html` | Main page and website navigation |
+| `wdc.html` | World Drivers' Championship history |
+| `wcc.html` | World Constructors' Championship history |
+| `driversandteams.html` | Formula 1 drivers and teams |
+| `contact.html` | Contact information |
+| `references.html` | Website references |
+| `CSS.css` | Custom website styling |
 
-You only need a web browser such as Chrome, Edge, Firefox, or Safari.
+## Installation and Usage
 
----
+The project is a static website. No package installation, backend server or database configuration is required.
 
-### Option 1: Clone the Repository
+An internet connection is recommended because Bootstrap resources are loaded through a CDN.
 
-If you have Git installed, open a terminal and run:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/alphanalgul/f1website.git
-```
-
-Then enter the project folder:
-
-```bash
 cd f1website
 ```
 
-Open the project in Visual Studio Code:
+Alternatively, download the repository as a ZIP archive using the GitHub Code menu and extract it locally.
 
-```bash
-code .
-```
+### 2. Open the website
 
----
+Open `index.html` directly in a web browser.
 
-### Option 2: Download as ZIP
+### 3. Run using Visual Studio Code Live Server (Optional)
 
-If you do not want to use Git:
+For local development:
 
-1. Go to the repository:
+1. Open the project folder in Visual Studio Code.
+2. Install the Live Server extension.
+3. Right-click `index.html`.
+4. Select Open with Live Server.
 
-   ```text
-   https://github.com/alphanalgul/f1website
-   ```
+The website will open in your browser and automatically refresh when changes are saved.
 
-2. Click the green **Code** button.
+## Updating the Local Repository
 
-3. Click **Download ZIP**.
-
-4. Extract the ZIP file.
-
-5. Open the extracted folder.
-
----
-
-## How to Run the Website
-
-### Method 1: Open Directly in Browser
-
-Open the project folder and double-click:
-
-```text
-index.html
-```
-
-The website will open in your default browser.
-
----
-
-### Method 2: Run with Visual Studio Code Live Server
-
-Visual Studio Code is not required, but it is recommended for editing and testing the project.
-
-To run the project with Live Server:
-
-1. Open the project folder in **Visual Studio Code**.
-2. Go to the **Extensions** tab.
-3. Search for **Live Server**.
-4. Install the Live Server extension.
-5. Right-click `index.html`.
-6. Click **Open with Live Server**.
-
-The website will open in your browser and automatically refresh when you save changes.
-
----
-
-## How to Pull the Latest Changes
-
-If you already cloned the repository and want to get the latest version, open the project folder in a terminal and run:
+If you have already cloned the repository, retrieve the latest changes using:
 
 ```bash
 git pull origin main
 ```
 
-This updates your local project with the latest changes from GitHub.
+## Future Improvements
 
+- Improving mobile responsiveness
+- Adding functional search and filtering
+- Expanding historical championship records
+- Adding more driver and team profiles
+- Improving accessibility
+- Adding custom JavaScript functionality
+- Deploying the website using GitHub Pages
 
+## Disclaimer
+
+This is an unofficial, fan-made educational project and is not affiliated with Formula 1 or its associated organizations.
+
+Historical information and third-party visual materials are used for informational purposes. Relevant sources are listed on the references page.
+
+## Author
+
+Alphan Algül
+
+Computer Engineering graduate from Middle East Technical University Northern Cyprus Campus (METU NCC).
+
+- [GitHub](https://github.com/alphanalgul)
+- [LinkedIn](https://www.linkedin.com/in/alphan-alg%C3%BCl-31502b266/)
